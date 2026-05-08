@@ -1,0 +1,4 @@
+symbol,exchange,symboltoken,avg_daily_value_inr,listing_date,last_close,under_surveillance,asm_flag,gsm_flag
+RELIANCE,NSE,2885,2000000000,2002-01-01,2800,false,false,false
+TCS,NSE,11536,1500000000,2004-08-25,3900,false,false,false
+INFY,NSE,1594,1300000000,1993-06-14,1500,false,false,false

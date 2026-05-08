@@ -1,0 +1,7 @@
+rbi_mpc_days:
+  - "2026-01-01"
+  - "2026-02-06"
+budget_days:
+  - "2026-02-01"
+election_result_days:
+  - "2026-05-15"

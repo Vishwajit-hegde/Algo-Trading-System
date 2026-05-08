@@ -1,0 +1,11 @@
+.env
+.venv/
+.DS_Store
+.cursor/
+*.egg-info/
+*.pyc
+__pycache__/
+logs/
+*.ipynb_checkpoints/
+*.duckdb
+.pytest_cache/
